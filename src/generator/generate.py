@@ -54,7 +54,7 @@ def inject(logs, kind):
     return logs
 
 
-def generate(minutes=2000, anomaly_rate=0.03, seed=42):
+def generate(minutes=10000, anomaly_rate=0.03, seed=42):
     random.seed(seed)
     start = datetime(2026, 1, 1)
     out = []
