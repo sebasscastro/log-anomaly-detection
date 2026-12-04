@@ -4,10 +4,11 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
-ANOMALY_TYPES = ["error_spike", "brute_force", "latency", "traffic_burst"]
+ANOMALY_TYPES = ["error_spike", "brute_force", "latency", "traffic_burst", "subtle"]
 
 
 def normal_minute(ts):
+    """Genera los logs de un minuto de tráfico normal."""
     n = max(1, int(random.gauss(120, 15)))
     logs = []
     for _ in range(n):
@@ -25,6 +26,7 @@ def normal_minute(ts):
 
 
 def inject(logs, kind):
+    """Convierte un minuto normal en un minuto con anomalía de tipo `kind`."""
     for log in logs:
         log["label"] = kind
         if kind == "error_spike" and random.random() < 0.35:
@@ -34,6 +36,12 @@ def inject(logs, kind):
         elif kind == "brute_force" and random.random() < 0.6:
             log.update(path="/login", status=401,
                        ip=f"192.168.1.{random.randint(1, 3)}")
+        elif kind == "subtle":
+            # Cambios pequeños en varias variables a la vez
+            log["latency_ms"] *= random.uniform(1.25, 1.45)
+            if random.random() < 0.03:
+                log["status"] = 500
+
     if kind == "traffic_burst":
         extra = []
         ts = datetime.fromisoformat(logs[0]["ts"])
