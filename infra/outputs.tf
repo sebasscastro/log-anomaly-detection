@@ -9,3 +9,7 @@ output "sns_topic_arn" {
 output "log_group_name" {
   value = aws_cloudwatch_log_group.app.name
 }
+
+output "lambda_name" {
+  value = aws_lambda_function.detector.function_name
+}

@@ -7,3 +7,8 @@ variable "alert_email" {
   type        = string
   description = "Email que recibe las alertas"
 }
+
+variable "schedule_enabled" {
+  type    = bool
+  default = true
+}
