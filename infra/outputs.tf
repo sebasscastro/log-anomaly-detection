@@ -13,3 +13,7 @@ output "log_group_name" {
 output "lambda_name" {
   value = aws_lambda_function.detector.function_name
 }
+
+output "dashboard_url" {
+  value = "https://${var.region}.console.aws.amazon.com/cloudwatch/home?region=${var.region}#dashboards/dashboard/log-anomaly"
+}
