@@ -8,6 +8,8 @@ attrs==26.1.0
 babel==2.19.0
 beautifulsoup4==4.15.0
 bleach==6.4.0
+boto3==1.44.18
+botocore==1.44.18
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
@@ -33,6 +35,7 @@ ipywidgets==8.1.9
 isoduration==20.11.0
 jedi==0.20.1
 Jinja2==3.1.6
+jmespath==1.1.0
 joblib==1.6.0
 json5==0.17.3
 jsonpointer==3.12
@@ -82,7 +85,7 @@ pycparser==3.12
 Pygments==2.21.0
 pyparsing==3.3.3
 pytest==9.2.0
-python-dateutil==4.0.0
+python-dateutil==2.9.0.post0
 python-json-logger==4.2.0
 PyYAML==6.0.4
 pyzmq==27.3.0
@@ -92,6 +95,7 @@ rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
+s3transfer==0.19.3
 scikit-learn==1.9.1
 scipy==1.18.1
 Send2Trash==2.2.0
