@@ -6,6 +6,8 @@
 
 Detección de anomalías en logs de aplicación casi en tiempo real, con alertas automáticas por correo. Es un pipeline serverless en AWS (Lambda, EventBridge, CloudWatch, SNS) que combina una regla clásica de z-score con un modelo Isolation Forest.
 
+La infraestructura de la captura se desplegó, se probó y se destruyó. El repo permite reproducirla de principio a fin.
+
 ![Dashboard de CloudWatch](docs/img/dashboard.png)
 
 ## Problema
