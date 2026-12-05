@@ -3,6 +3,7 @@
 ![CI](https://github.com/sebasscastro/log-anomaly-detection/actions/workflows/ci.yml/badge.svg)
 
 Near real-time anomaly detection on application logs, with automatic email alerts. A serverless pipeline on AWS (Lambda, EventBridge, CloudWatch, SNS) that combines a classic z-score rule with an Isolation Forest model.
+
 The infrastructure shown in the dashboard screenshot was deployed, tested and destroyed. The repo reproduces it end to end.
 
 ![CloudWatch dashboard](docs/img/dashboard.png)
